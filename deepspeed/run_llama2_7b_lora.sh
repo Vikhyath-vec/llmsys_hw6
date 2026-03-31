@@ -25,7 +25,7 @@ deepspeed main.py \
    --num_warmup_steps 0 \
    --seed 1234 \
    --gradient_checkpointing \
-   --dtype bf16 \
+   --dtype fp16 \
    --zero_stage $ZERO_STAGE \
    --deepspeed \
    --output_dir $OUTPUT \
